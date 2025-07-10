@@ -1,10 +1,15 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
+import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+
+const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
+const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-plus-jakarta-sans', weight: ['700', '800'] });
+
 
 export const metadata: Metadata = {
-  title: 'AI.MAN',
-  description: "Faster Data With AI.",
+  title: 'SEOtalos',
+  description: "Boost your website's SEO",
 };
 
 export default function RootLayout({
@@ -14,12 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet" />
-      </head>
-      <body className="font-body antialiased bg-background">
+      <body className={`${inter.variable} ${plusJakartaSans.variable} font-sans antialiased bg-background`}>
         {children}
         <Toaster />
       </body>
