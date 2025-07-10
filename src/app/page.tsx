@@ -1,11 +1,7 @@
 import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
-import Features from "@/components/landing/Features";
-import Preview from "@/components/landing/Preview";
-import About from "@/components/landing/About";
-import Testimonials from "@/components/landing/Testimonials";
-import Contact from "@/components/landing/Contact";
-import Footer from "@/components/landing/Footer";
+import Technologies from "@/components/landing/Technologies";
+import Promo from "@/components/landing/Promo";
 
 export default function Home() {
   return (
@@ -13,13 +9,9 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <Features />
-        <Preview />
-        <About />
-        <Testimonials />
-        <Contact />
+        <Technologies />
+        <Promo />
       </main>
-      <Footer />
     </div>
   );
 }
