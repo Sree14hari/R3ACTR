@@ -7,15 +7,6 @@ import { Smartphone, Palette, Cpu, Globe } from "lucide-react";
 
 const founders = [
   {
-    name: "SreeHari R",
-    role: "Co-Founder & App Developer",
-    description: "Expert in Flutter and cross-platform mobile/web development. Leads end-to-end app creation — from UI to deployment — with a focus on speed, simplicity, and offline capabilities.",
-    icon: Smartphone,
-    initials: "SR",
-    image: "https://placehold.co/128x128.png",
-    aiHint: "developer portrait"
-  },
-  {
     name: "Abhinav R",
     role: "Co-Founder & UI/UX Designer",
     description: "Designs intuitive, accessible, and beautiful interfaces. Ensures every product feels as good as it functions — blending usability with a modern aesthetic.",
@@ -23,6 +14,15 @@ const founders = [
     initials: "AR",
     image: "https://placehold.co/128x128.png",
     aiHint: "designer portrait"
+  },
+  {
+    name: "SreeHari R",
+    role: "Co-Founder & App Developer",
+    description: "Expert in Flutter and cross-platform mobile/web development. Leads end-to-end app creation — from UI to deployment — with a focus on speed, simplicity, and offline capabilities.",
+    icon: Smartphone,
+    initials: "SR",
+    image: "https://placehold.co/128x128.png",
+    aiHint: "developer portrait"
   },
   {
     name: "Kalidas V.S",
