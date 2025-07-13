@@ -10,10 +10,18 @@ import Footer from "@/components/landing/Footer";
 export default function Home() {
   const [loading, setLoading] = useState(true);
 
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setLoading(false);
+    }, 2000); // Show loader for 2 seconds
+
+    return () => clearTimeout(timer);
+  }, []);
+
   return (
     <>
       {loading ? (
-        <Loader onComplete={() => setLoading(false)} />
+        <Loader />
       ) : (
         <div className="flex flex-col min-h-screen bg-background text-foreground">
           <Header />
