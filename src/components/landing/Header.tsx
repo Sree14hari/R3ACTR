@@ -27,8 +27,8 @@ export default function Header() {
             <Image
               src="/images/rfretr.png"
               alt="R3ACTR Logo"
-              width={100}
-              height={20}
+              width={80}
+              height={16}
               priority
             />
           </Link>

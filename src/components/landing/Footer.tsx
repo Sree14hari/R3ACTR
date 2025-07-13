@@ -12,8 +12,8 @@ export default function Footer() {
                         <Image
                           src="/images/rfretr.png"
                           alt="R3ACTR Logo"
-                          width={120}
-                          height={24}
+                          width={100}
+                          height={20}
                         />
                     </Link>
                     <p className="text-muted-foreground mt-4 max-w-sm">
@@ -29,8 +29,8 @@ export default function Footer() {
                 <div className="flex gap-4 text-sm text-muted-foreground mt-4 md:mt-0">
                     <Link href="#" className="hover:text-foreground">Privacy</Link>
                     <Link href="#" className="hover:text-foreground">Legal</Link>
-                    <Link href="#" className="hover:text-foreground">Terms</Link>
-                    <Link href="#" className="hover:text-foreground">Sitemap</Link>
+                    <Link href="#" className="hover-text-foreground">Terms</Link>
+                    <Link href="#" className="hover-text-foreground">Sitemap</Link>
                 </div>
             </div>
         </div>
