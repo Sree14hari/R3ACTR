@@ -35,12 +35,8 @@ export default function ProjectsPage() {
                             transition={{ duration: 0.5 }}
                             className="text-center mb-12"
                         >
-                            <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl text-primary font-display flex items-center justify-center gap-4">
-                                <span>Our Ongoing Project</span>
-                                <span className="relative flex h-3 w-3">
-                                  <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75"></span>
-                                  <span className="relative inline-flex rounded-full h-3 w-3 bg-green-500"></span>
-                                </span>
+                            <h1 className="text-4xl font-bold tracking-tighter sm:text-5xl text-primary font-display">
+                                Our Ongoing Project
                             </h1>
                             <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-xl">
                                 Introducing our flagship academic companion.
