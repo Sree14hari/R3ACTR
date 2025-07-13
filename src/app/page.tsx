@@ -5,6 +5,7 @@ import Hero from "@/components/landing/Hero";
 import Overview from "@/components/landing/Overview";
 import Background from "@/components/landing/Background";
 import Footer from "@/components/landing/Footer";
+import Founders from "@/components/landing/Founders";
 
 export default function Home() {
   return (
@@ -15,6 +16,7 @@ export default function Home() {
         <main className="flex-1">
           <Hero />
           <Overview />
+          <Founders />
         </main>
         <Footer />
       </div>
