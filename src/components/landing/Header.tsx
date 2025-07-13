@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Bot, ChevronDown } from "lucide-react";
+import { Bot, Instagram, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
 
 const navLinks = [
@@ -43,13 +43,19 @@ export default function Header() {
               </motion.div>
             ))}
           </nav>
-          <div className="flex items-center justify-end space-x-4">
-            <Button variant="ghost">
-              Login
-            </Button>
-            <Button>
-              Sign Up
-            </Button>
+          <div className="flex items-center justify-end space-x-2">
+            <Link href="#" target="_blank" rel="noopener noreferrer">
+                <Button variant="ghost" size="icon">
+                    <Instagram className="h-5 w-5" />
+                    <span className="sr-only">Instagram</span>
+                </Button>
+            </Link>
+            <Link href="#" target="_blank" rel="noopener noreferrer">
+                <Button variant="ghost" size="icon">
+                    <Linkedin className="h-5 w-5" />
+                    <span className="sr-only">LinkedIn</span>
+                </Button>
+            </Link>
           </div>
         </div>
       </div>
