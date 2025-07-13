@@ -65,6 +65,62 @@ export default function Hero() {
             delay: 2,
           }}
         />
+        <motion.div
+          style={{
+            clipPath:
+              'polygon(100% 0, 100% 100%, 0 100%, 0 80%, 50% 50%, 0 20%)',
+          }}
+          className="relative left-[calc(50%+20rem)] top-[-5rem] aspect-[1155/678] w-[45rem] -translate-x-1/2 rotate-[-45deg] bg-gradient-to-tr from-[#8085ff] to-[#4338ca] opacity-15 sm:left-[calc(50%+30rem)] sm:w-[80rem]"
+          animate={{
+            rotate: [-45, -25, -45],
+            x: ["-50%", "-50%", "-50%"],
+            y: [0, 50, 0],
+          }}
+          transition={{
+            duration: 35,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 7,
+          }}
+        />
+        <motion.div
+          style={{
+            clipPath:
+              'polygon(50% 100%, 100% 50%, 50% 0, 0 50%)',
+          }}
+          className="relative left-[calc(50%-15rem)] top-[15rem] aspect-[1155/678] w-[30rem] -translate-x-1/2 rotate-[5deg] bg-gradient-to-tr from-[#6d28d9] to-[#2a2d67] opacity-20 sm:left-[calc(50%-20rem)] sm:w-[60rem]"
+          animate={{
+            rotate: [5, 25, 5],
+            x: ["-50%", "-45%", "-50%"],
+            scale: [1, 1.2, 1],
+          }}
+          transition={{
+            duration: 28,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 1,
+          }}
+        />
+         <motion.div
+          style={{
+            clipPath:
+              'polygon(50% 0, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%)',
+          }}
+          className="relative left-[calc(50%+5rem)] top-[5rem] aspect-[1155/678] w-[25rem] -translate-x-1/2 rotate-[5deg] bg-gradient-to-tr from-[#8085ff] to-[#4338ca] opacity-25 sm:left-[calc(50%+10rem)] sm:w-[50rem]"
+          animate={{
+            y: [0, -60, 0],
+            scale: [1, 1.1, 1],
+          }}
+          transition={{
+            duration: 40,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 3,
+          }}
+        />
       </div>
 
       <motion.div 
@@ -81,7 +137,7 @@ export default function Hero() {
             stiffness: 100,
             delay: 0.2,
           }}
-          className="font-display text-[15vw] lg:text-[10vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
+          className="font-display text-[10vw] lg:text-[8vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
         >
           R3ACTR
         </motion.h1>
