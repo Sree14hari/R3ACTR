@@ -19,8 +19,50 @@ const cardVariants = {
 
 export default function Overview() {
   return (
-    <section id="overview" className="py-20 sm:py-32 bg-background">
-      <div className="container mx-auto px-4">
+    <section id="overview" className="relative py-20 sm:py-32 bg-background overflow-hidden">
+      <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-0 z-0 transform-gpu overflow-hidden blur-3xl"
+      >
+        <motion.div
+          style={{
+            clipPath:
+              'polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)',
+          }}
+          className="relative left-[calc(50%+20rem)] aspect-[1155/678] w-[36.125rem] translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-[#8085ff] to-[#4c51bf] opacity-10 sm:left-[calc(50%+30rem)] sm:w-[72.1875rem]"
+          animate={{
+            rotate: [30, 60, 30],
+            x: ["50%", "60%", "50%"],
+            y: [0, 20, 0],
+          }}
+          transition={{
+            duration: 25,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+          }}
+        />
+         <motion.div
+          style={{
+            clipPath: 'circle(30% at 20% 70%)',
+          }}
+          className="relative left-[calc(50%-25rem)] top-[10rem] aspect-[1155/678] w-[35rem] -translate-x-1/2 rotate-[-20deg] bg-gradient-to-tr from-[#4c51bf] to-[#6d28d9] opacity-10"
+          animate={{
+            scale: [1, 1.2, 1],
+            y: [0, -20, 0],
+            x: ["-50%", "-60%", "-50%"]
+          }}
+          transition={{
+            duration: 30,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 2,
+          }}
+        />
+      </div>
+
+      <div className="container mx-auto px-4 relative z-10">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
