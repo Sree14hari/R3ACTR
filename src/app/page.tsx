@@ -6,6 +6,7 @@ import Overview from "@/components/landing/Overview";
 import Background from "@/components/landing/Background";
 import Footer from "@/components/landing/Footer";
 import Founders from "@/components/landing/Founders";
+import Contact from "@/components/landing/Contact";
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
           <Hero />
           <Overview />
           <Founders />
+          <Contact />
         </main>
         <Footer />
       </div>
