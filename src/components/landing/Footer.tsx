@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Bot } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 
 export default function Footer() {
@@ -8,9 +8,13 @@ export default function Footer() {
         <div className="container mx-auto px-4 py-8">
             <div className="grid md:grid-cols-2 gap-8 items-center">
                 <div>
-                     <Link href="/" className="mr-6 flex items-center space-x-2">
-                        <Bot className="h-6 w-6 text-primary" />
-                        <span className="font-bold text-lg font-display">R3ACTR</span>
+                     <Link href="/" className="mr-6 flex items-center">
+                        <Image
+                          src="/images/Untitled desidrgtgn.png"
+                          alt="R3ACTR Logo"
+                          width={150}
+                          height={30}
+                        />
                     </Link>
                     <p className="text-muted-foreground mt-4 max-w-sm">
                        Accelerate your development workflow.

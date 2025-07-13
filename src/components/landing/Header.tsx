@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Bot, Instagram, Linkedin } from "lucide-react";
+import { Instagram, Linkedin } from "lucide-react";
 import { motion } from "framer-motion";
+import Image from "next/image";
 
 const navLinks = [
   { href: "#features", label: "Features" },
@@ -22,9 +23,14 @@ export default function Header() {
     >
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center">
-          <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Bot className="h-6 w-6 text-primary" />
-            <span className="font-bold text-lg font-display">R3ACTR</span>
+          <Link href="/" className="mr-6 flex items-center">
+            <Image
+              src="/images/Untitled desidrgtgn.png"
+              alt="R3ACTR Logo"
+              width={120}
+              height={24}
+              priority
+            />
           </Link>
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-muted-foreground flex-1 justify-center">
             {navLinks.map((link, i) => (
