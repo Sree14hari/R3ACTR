@@ -36,7 +36,7 @@ export default function Overview() {
           <h2 className="text-4xl font-bold tracking-tighter sm:text-5xl text-primary font-display">
             Who We Are
           </h2>
-          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-xl font-sans">
+          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-xl">
             Built by Students. Powered by Passion.
           </p>
         </motion.div>

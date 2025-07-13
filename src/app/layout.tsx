@@ -27,7 +27,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <body className={`${orbitron.variable} ${inter.variable} font-sans antialiased bg-background`}>
+      <body className={`${orbitron.variable} ${inter.variable} font-display antialiased bg-background`}>
         {children}
         <Toaster />
       </body>
