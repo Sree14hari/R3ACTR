@@ -8,8 +8,8 @@ const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--fon
 
 
 export const metadata: Metadata = {
-  title: 'SEOtalos',
-  description: "Boost your website's SEO",
+  title: 'Monexo',
+  description: "Your All-in-One Finance Management Platform",
 };
 
 export default function RootLayout({

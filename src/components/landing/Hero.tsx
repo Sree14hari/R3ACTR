@@ -1,68 +1,64 @@
 import { Button } from "@/components/ui/button";
-import { Badge } from "@/components/ui/badge";
-import { ChevronRight, Sparkles } from "lucide-react";
-import { Apple, Framer, Linkedin, Workflow } from "lucide-react";
-import { Google } from "@/components/icons/Google";
-import { Microsoft } from "@/components/icons/Microsoft";
-import { StarIcon } from "@/components/icons/Star";
-
+import { ArrowRight, Banknote } from "lucide-react";
+import Image from "next/image";
 
 export default function Hero() {
   return (
-    <section className="relative w-full py-20 md:py-32">
-      <div className="container mx-auto px-4 text-left relative z-10">
-        <div className="grid md:grid-cols-2 gap-8 items-center">
-            <div>
-                <Badge
-                variant="outline"
-                className="mb-6 bg-card/50 border-border"
-                >
-                <Sparkles className="h-4 w-4 mr-2 text-primary" />
-                Latest AI Integration just arrived
-                </Badge>
-                <h1 className="font-extrabold text-5xl md:text-6xl lg:text-7xl tracking-tighter mb-4 font-display">
-                Boost your
-                <br />
-                website's SEO
-                </h1>
-                <p className="text-lg text-muted-foreground max-w-xl mb-8">
-                Best analytics app for agencies, consultants, affiliates, and e-commerce.
-                </p>
-                <div className="flex justify-start gap-4 mb-16">
-                <Button size="lg">
-                    Start a Free Trial <ChevronRight className="ml-2 h-4 w-4" />
-                </Button>
-                <Button size="lg" variant="outline">
-                    Watch Demo
-                </Button>
+    <section className="relative w-full py-20 md:py-32 overflow-hidden">
+      <div className="container mx-auto px-4 text-center relative z-10">
+        
+        {/* Giant Text in Background */}
+        <h1 className="absolute inset-x-0 top-1/2 -translate-y-1/2 font-extrabold text-[20vw] md:text-[18vw] lg:text-[15rem] text-gray-500/10 leading-none select-none z-0">
+          Monexo
+        </h1>
+        
+        {/* UI Images */}
+        <div className="relative z-10 flex justify-center items-center">
+          <div className="relative w-full max-w-5xl h-[400px] md:h-[600px]">
+            <Image 
+              src="https://placehold.co/300x400.png"
+              alt="App Screenshot 1"
+              width={300}
+              height={400}
+              className="absolute top-0 left-0 -translate-x-1/4 md:-translate-x-1/3 rotate-[-15deg] rounded-3xl shadow-2xl bg-white/5 backdrop-blur-md border border-white/10"
+              data-ai-hint="finance app dark"
+            />
+             <Image 
+              src="https://placehold.co/350x700.png"
+              alt="App Screenshot center"
+              width={350}
+              height={700}
+              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 rounded-3xl shadow-2xl bg-white/5 backdrop-blur-md border border-white/10"
+              data-ai-hint="finance app dark"
+            />
+             <Image 
+              src="https://placehold.co/300x400.png"
+              alt="App Screenshot 2"
+              width={300}
+              height={400}
+              className="absolute bottom-0 right-0 translate-x-1/4 md:translate-x-1/3 rotate-[15deg] rounded-3xl shadow-2xl bg-white/5 backdrop-blur-md border border-white/10"
+              data-ai-hint="finance app dark"
+            />
+          </div>
+        </div>
+
+        {/* Bottom Bar */}
+        <div className="absolute bottom-8 left-0 right-0 z-30">
+            <div className="container mx-auto px-4">
+                <div className="flex justify-between items-center">
+                    <div className="flex items-center gap-2 text-sm text-muted-foreground">
+                        <Banknote className="w-5 h-5" />
+                        <span>Expense Control</span>
+                    </div>
+                    <p className="text-sm text-muted-foreground hidden md:block">Your All-in-One Finance Management Platform</p>
+                    <Button variant="outline" className="bg-primary/10 border-primary/20 hover:bg-primary/20">
+                        Figma File <ArrowRight className="ml-2 h-4 w-4" />
+                    </Button>
                 </div>
-                 <div className="flex justify-start items-center gap-8 md:gap-12 flex-wrap text-muted-foreground">
-                    <Google className="h-6 w-auto" />
-                    <div className="flex items-center gap-2">
-                        <Framer className="h-5 w-5" /> Framer
-                    </div>
-                    <div className="flex items-center gap-2">
-                        <Apple className="h-5 w-5" /> Apple
-                    </div>
-                    <div className="flex items-center gap-2">
-                        <Workflow className="h-5 w-5" /> Adobe
-                    </div>
-                    <div className="flex items-center gap-2">
-                        <Linkedin className="h-5 w-5" /> LinkedIn
-                    </div>
-                    <div className="flex items-center gap-2">
-                        <Microsoft className="h-5 w-5" /> Microsoft
-                    </div>
-                </div>
-            </div>
-            <div className="relative hidden md:block">
-                 <StarIcon className="absolute top-0 left-1/2 w-16 h-16 text-primary/80 animate-pulse" />
-                 <StarIcon className="absolute top-1/4 right-0 w-24 h-24 text-primary/70 animate-pulse delay-75" />
-                 <StarIcon className="absolute bottom-1/4 left-0 w-12 h-12 text-primary/60 animate-pulse delay-150" />
-                 <StarIcon className="absolute bottom-0 right-1/2 w-20 h-20 text-primary/90 animate-pulse delay-200" />
             </div>
         </div>
       </div>
+       <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-20 pointer-events-none"></div>
     </section>
   );
 }
