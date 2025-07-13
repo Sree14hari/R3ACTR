@@ -1,9 +1,11 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
+import { Card, CardContent, CardHeader, CardTitle, CardFooter } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Smartphone, Palette, Cpu, Globe } from "lucide-react";
+import { Palette, Smartphone, Cpu, Globe, Linkedin, Github, Mail } from "lucide-react";
+import Link from "next/link";
+import { Button } from "@/components/ui/button";
 
 const founders = [
   {
@@ -13,7 +15,10 @@ const founders = [
     icon: Palette,
     initials: "AR",
     image: "/images/abhinav.png",
-    aiHint: "designer portrait"
+    aiHint: "designer portrait",
+    linkedin: "https://www.linkedin.com/in/abhinav-r-a2b970286",
+    github: "https://github.com/abhinavr-19",
+    email: "abhinavkichu67@gmail.com",
   },
   {
     name: "SreeHari R",
@@ -22,7 +27,10 @@ const founders = [
     icon: Smartphone,
     initials: "SR",
     image: "/images/sreehari.png",
-    aiHint: "developer portrait"
+    aiHint: "developer portrait",
+    linkedin: "https://www.linkedin.com/in/sree14hari/",
+    github: "https://github.com/Sree14hari",
+    email: "sreehari14shr@gmail.com",
   },
   {
     name: "Kalidas V.S",
@@ -31,7 +39,10 @@ const founders = [
     icon: Cpu,
     initials: "KV",
     image: "/images/kalidas.png",
-    aiHint: "engineer portrait"
+    aiHint: "engineer portrait",
+    linkedin: "https://www.linkedin.com/in/kalidas-v-s-853b0a293",
+    github: "https://github.com/Kalidas797",
+    email: "kalidasvs797@gmail.com",
   },
   {
     name: "Neeraj Sukumaran",
@@ -40,7 +51,10 @@ const founders = [
     icon: Globe,
     initials: "NS",
     image: "/images/neeraj.png",
-    aiHint: "developer portrait"
+    aiHint: "developer portrait",
+    linkedin: "https://www.linkedin.com/in/neeraj-sukumaran-27b6122a1",
+    github: "https://github.com/Neeraj2303",
+    email: "neerajofficial1133@gmail.com",
   },
 ];
 
@@ -107,6 +121,28 @@ export default function Founders() {
                     {founder.description}
                   </p>
                 </CardContent>
+                <CardFooter className="justify-center pt-4">
+                  <div className="flex items-center space-x-2">
+                    <Link href={founder.linkedin} target="_blank" rel="noopener noreferrer">
+                      <Button variant="ghost" size="icon" className="hover:text-primary">
+                        <Linkedin className="h-5 w-5" />
+                        <span className="sr-only">LinkedIn</span>
+                      </Button>
+                    </Link>
+                    <Link href={founder.github} target="_blank" rel="noopener noreferrer">
+                      <Button variant="ghost" size="icon" className="hover:text-primary">
+                        <Github className="h-5 w-5" />
+                        <span className="sr-only">GitHub</span>
+                      </Button>
+                    </Link>
+                    <Link href={`mailto:${founder.email}`}>
+                      <Button variant="ghost" size="icon" className="hover:text-primary">
+                        <Mail className="h-5 w-5" />
+                        <span className="sr-only">Email</span>
+                      </Button>
+                    </Link>
+                  </div>
+                </CardFooter>
               </Card>
             </motion.div>
           ))}
