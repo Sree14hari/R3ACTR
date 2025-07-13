@@ -1,13 +1,13 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
-import { Inter } from 'next/font/google';
-import localFont from 'next/font/local';
+import { Inter, Funnel_Display } from 'next/font/google';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const elianto = localFont({
-  src: '../../public/fonts/Elianto-Regular.ttf',
+const funnelDisplay = Funnel_Display({
+  subsets: ['latin'],
   variable: '--font-display',
+  weight: ['300', '400', '500', '600', '700', '800'],
   display: 'swap',
 });
 
@@ -24,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <body className={`${inter.variable} ${elianto.variable} font-sans antialiased bg-background`}>
+      <body className={`${inter.variable} ${funnelDisplay.variable} font-sans antialiased bg-background`}>
         {children}
         <Toaster />
       </body>
