@@ -14,7 +14,7 @@ import { ArrowUpRight } from "lucide-react";
 const project = {
     title: "SemSync – Your Smart Academic Companion",
     description: "SemSync is an all-in-one academic toolkit designed for Kerala Technical University (KTU) students. Built by the R3ACTR team, SemSync simplifies the student journey by bringing together everything you need — notes, past question papers, college events, and more — all in one clean, intuitive app.",
-    image: "https://placehold.co/1200x800.png",
+    image: "https://images.hindustantimes.com/rf/image_size_640x362/HT/p2/2015/12/01/Pictures/_c34102da-9849-11e5-b4f4-1b7a09ed2cea.jpg",
     aiHint: "academic app mobile",
     tags: ["Flutter", "Firebase", "Education", "Mobile App"],
     link: "https://drive.google.com/file/d/1h1UWFbSncSAlQUcDezh54nApVxpfaM9o/view?usp=sharing",
