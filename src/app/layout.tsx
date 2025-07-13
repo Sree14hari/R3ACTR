@@ -5,8 +5,8 @@ import { Inter } from 'next/font/google';
 import localFont from 'next/font/local';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const beyno = localFont({
-  src: '../../public/fonts/BEYNO.otf',
+const elianto = localFont({
+  src: '../../public/fonts/Elianto-Regular.ttf',
   variable: '--font-display',
   display: 'swap',
 });
@@ -24,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <body className={`${inter.variable} ${beyno.variable} font-sans antialiased bg-background`}>
+      <body className={`${inter.variable} ${elianto.variable} font-sans antialiased bg-background`}>
         {children}
         <Toaster />
       </body>
