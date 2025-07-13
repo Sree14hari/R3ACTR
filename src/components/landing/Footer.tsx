@@ -12,8 +12,8 @@ export default function Footer() {
                         <Image
                           src="/images/rfretr.png"
                           alt="R3ACTR Logo"
-                          width={150}
-                          height={30}
+                          width={120}
+                          height={24}
                         />
                     </Link>
                     <p className="text-muted-foreground mt-4 max-w-sm">
