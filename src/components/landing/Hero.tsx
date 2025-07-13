@@ -46,6 +46,25 @@ export default function Hero() {
             delay: 5,
           }}
         />
+        <motion.div
+           style={{
+            clipPath:
+              'polygon(20% 0%, 80% 0%, 100% 100%, 0% 100%)',
+          }}
+          className="relative left-[calc(50%-20rem)] top-[-15rem] aspect-[1155/678] w-[50rem] -translate-x-1/2 rotate-[-10deg] bg-gradient-to-tr from-[#8085ff] to-[#2a2d67] opacity-25 sm:left-[calc(50%-25rem)] sm:w-[90rem]"
+          animate={{
+            rotate: [-10, 10, -10],
+            x: ["-50%", "-55%", "-50%"],
+            y: [0, 30, 0],
+          }}
+          transition={{
+            duration: 30,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 2,
+          }}
+        />
       </div>
 
       <motion.div 
@@ -62,7 +81,7 @@ export default function Hero() {
             stiffness: 100,
             delay: 0.2,
           }}
-          className="font-display text-[15vw] lg:text-[18vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
+          className="font-display text-[15vw] lg:text-[10vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
         >
           R3ACTR
         </motion.h1>
