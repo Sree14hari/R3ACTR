@@ -1,14 +1,13 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
-import { Inter, Funnel_Display } from 'next/font/google';
+import { Inter, Orbitron } from 'next/font/google';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const funnelDisplay = Funnel_Display({
+const orbitron = Orbitron({
   subsets: ['latin'],
   variable: '--font-display',
-  weight: ['300', '400', '500', '600', '700', '800'],
-  display: 'swap',
+  weight: ['400', '500', '600', '700', '800', '900'],
 });
 
 
@@ -24,7 +23,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <body className={`${inter.variable} ${funnelDisplay.variable} font-sans antialiased bg-background`}>
+      <body className={`${inter.variable} ${orbitron.variable} font-sans antialiased bg-background`}>
         {children}
         <Toaster />
       </body>
