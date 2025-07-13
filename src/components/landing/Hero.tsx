@@ -7,7 +7,7 @@ export default function Hero() {
     <section className="relative w-full h-screen flex items-center justify-center overflow-hidden">
        <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 -top-40 z-0 transform-gpu overflow-hidden blur-3xl sm:-top-80"
+        className="pointer-events-none absolute inset-0 z-0 transform-gpu overflow-hidden blur-3xl"
       >
         <motion.div
            style={{
@@ -25,6 +25,25 @@ export default function Hero() {
             ease: "easeInOut",
             repeat: Infinity,
             repeatType: "mirror",
+          }}
+        />
+        <motion.div
+           style={{
+            clipPath:
+              'polygon(50% 0%, 100% 38%, 82% 100%, 18% 100%, 0% 38%)',
+          }}
+          className="relative left-[calc(50%+10rem)] top-[10rem] aspect-[1155/678] w-[40rem] -translate-x-1/2 rotate-[15deg] bg-gradient-to-tr from-[#4c51bf] to-[#2a2d67] opacity-20 sm:left-[calc(50%+15rem)] sm:w-[80rem]"
+          animate={{
+            rotate: [15, -15, 15],
+            x: ["-50%", "-60%", "-50%"],
+            y: [0, -40, 0],
+          }}
+          transition={{
+            duration: 25,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 5,
           }}
         />
       </div>
