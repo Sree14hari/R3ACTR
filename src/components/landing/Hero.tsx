@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 export default function Hero() {
   return (
-    <section className="relative w-full h-[calc(100vh-4rem)] flex items-center justify-center overflow-hidden">
+    <section className="relative w-full h-screen flex items-center justify-center overflow-hidden">
        <div
         aria-hidden="true"
         className="pointer-events-none absolute inset-x-0 -top-40 z-0 transform-gpu overflow-hidden blur-3xl sm:-top-80"
@@ -43,7 +43,7 @@ export default function Hero() {
             stiffness: 100,
             delay: 0.2,
           }}
-          className="font-display text-8xl md:text-9xl font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70"
+          className="font-display text-[20vw] lg:text-[25vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
         >
           R3ACTR
         </motion.h1>
