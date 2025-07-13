@@ -24,6 +24,7 @@ export default function Footer() {
                 width={80}
                 height={16}
                 priority
+                className="dark:invert-0 invert"
               />
             </Link>
             <p className="text-sm text-muted-foreground font-sans">

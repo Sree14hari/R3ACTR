@@ -57,6 +57,7 @@ export default function Header() {
               width={80}
               height={16}
               priority
+              className="dark:invert-0 invert"
             />
           </Link>
           <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-muted-foreground">
@@ -116,6 +117,7 @@ export default function Header() {
                       width={80}
                       height={16}
                       priority
+                      className="dark:invert-0 invert"
                     />
                   </Link>
                   <nav className="flex flex-col items-start gap-6 text-lg font-medium">
