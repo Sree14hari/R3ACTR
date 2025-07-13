@@ -27,8 +27,8 @@ export default function Header() {
       className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur-sm"
     >
       <div className="container mx-auto px-4">
-        <div className="flex h-16 items-center">
-          <Link href="/" className="mr-auto flex items-center">
+        <div className="flex h-16 items-center justify-between">
+          <Link href="/" className="flex items-center">
             <Image
               src="/images/rfretr.png"
               alt="R3ACTR Logo"
@@ -54,19 +54,21 @@ export default function Header() {
               </motion.div>
             ))}
           </nav>
-          <div className="flex items-center justify-end space-x-2 ml-auto md:ml-0">
-            <Link href="https://www.instagram.com/r3actr/?__pwa=1" target="_blank" rel="noopener noreferrer">
-                <Button variant="ghost" size="icon">
-                    <Instagram className="h-5 w-5" />
-                    <span className="sr-only">Instagram</span>
-                </Button>
-            </Link>
-            <Link href="https://www.linkedin.com/company/r3actr-innovations/" target="_blank" rel="noopener noreferrer">
-                <Button variant="ghost" size="icon">
-                    <Linkedin className="h-5 w-5" />
-                    <span className="sr-only">LinkedIn</span>
-                </Button>
-            </Link>
+          <div className="flex items-center justify-end space-x-2">
+            <div className="hidden md:flex items-center space-x-2">
+                <Link href="https://www.instagram.com/r3actr/?__pwa=1" target="_blank" rel="noopener noreferrer">
+                    <Button variant="ghost" size="icon">
+                        <Instagram className="h-5 w-5" />
+                        <span className="sr-only">Instagram</span>
+                    </Button>
+                </Link>
+                <Link href="https://www.linkedin.com/company/r3actr-innovations/" target="_blank" rel="noopener noreferrer">
+                    <Button variant="ghost" size="icon">
+                        <Linkedin className="h-5 w-5" />
+                        <span className="sr-only">LinkedIn</span>
+                    </Button>
+                </Link>
+            </div>
             <div className="md:hidden">
               <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
                 <SheetTrigger asChild>
