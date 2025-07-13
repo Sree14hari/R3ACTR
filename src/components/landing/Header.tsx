@@ -7,9 +7,8 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 
 const navLinks = [
-  { href: "#features", label: "Features" },
-  { href: "#pricing", label: "Pricing" },
-  { href: "#testimonials", label: "Testimonials" },
+  { href: "#overview", label: "Overview" },
+  { href: "#members", label: "Members" },
   { href: "#contact", label: "Contact" },
 ];
 
