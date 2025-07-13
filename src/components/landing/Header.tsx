@@ -25,7 +25,7 @@ export default function Header() {
         <div className="flex h-16 items-center">
           <Link href="/" className="mr-6 flex items-center">
             <Image
-              src="/images/Untitled desidrgtgn.png"
+              src="/images/rfretr.png"
               alt="R3ACTR Logo"
               width={120}
               height={24}

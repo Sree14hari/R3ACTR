@@ -10,7 +10,7 @@ export default function Footer() {
                 <div>
                      <Link href="/" className="mr-6 flex items-center">
                         <Image
-                          src="/images/Untitled desidrgtgn.png"
+                          src="/images/rfretr.png"
                           alt="R3ACTR Logo"
                           width={150}
                           height={30}
