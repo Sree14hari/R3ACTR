@@ -121,6 +121,40 @@ export default function Hero() {
             delay: 3,
           }}
         />
+        <motion.div
+          style={{
+            clipPath: 'circle(20% at 80% 80%)',
+          }}
+          className="relative left-[calc(50%-25rem)] top-[20rem] aspect-[1155/678] w-[35rem] -translate-x-1/2 rotate-[-20deg] bg-gradient-to-tr from-[#4c51bf] to-[#6d28d9] opacity-20"
+          animate={{
+            scale: [1, 1.3, 1],
+            y: [0, -30, 0],
+          }}
+          transition={{
+            duration: 32,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 4,
+          }}
+        />
+        <motion.div
+          style={{
+            clipPath: 'ellipse(40% 60% at 50% 50%)',
+          }}
+          className="relative left-[calc(50%+25rem)] top-[-20rem] aspect-[1155/678] w-[40rem] -translate-x-1/2 rotate-[25deg] bg-gradient-to-tr from-[#8085ff] to-[#2a2d67] opacity-15"
+          animate={{
+            rotate: [25, 5, 25],
+            scale: [1, 1.1, 1],
+          }}
+          transition={{
+            duration: 38,
+            ease: "easeInOut",
+            repeat: Infinity,
+            repeatType: "mirror",
+            delay: 6,
+          }}
+        />
       </div>
 
       <motion.div 
