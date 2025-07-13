@@ -2,6 +2,7 @@
 
 import Header from "@/components/landing/Header";
 import Hero from "@/components/landing/Hero";
+import Overview from "@/components/landing/Overview";
 
 export default function Home() {
   return (
@@ -9,6 +10,7 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
+        <Overview />
       </main>
     </div>
   );
