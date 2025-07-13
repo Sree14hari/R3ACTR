@@ -4,8 +4,14 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Instagram, Linkedin } from "lucide-react";
 import Image from "next/image";
+import { motion } from "framer-motion";
 
 export default function Footer() {
+  const socialHover = {
+    scale: 1.2,
+    transition: { type: "spring", stiffness: 300, damping: 10 },
+  };
+
   return (
     <footer className="relative z-10 border-t border-border/40 bg-background/95 py-8">
       <div className="container mx-auto px-4">
@@ -26,16 +32,20 @@ export default function Footer() {
           </div>
           <div className="flex items-center space-x-2">
             <Link href="https://www.instagram.com/r3actr/?__pwa=1" target="_blank" rel="noopener noreferrer">
-              <Button variant="ghost" size="icon">
-                <Instagram className="h-5 w-5" />
-                <span className="sr-only">Instagram</span>
-              </Button>
+              <motion.div whileHover={socialHover}>
+                <Button variant="ghost" size="icon">
+                  <Instagram className="h-5 w-5" />
+                  <span className="sr-only">Instagram</span>
+                </Button>
+              </motion.div>
             </Link>
             <Link href="https://www.linkedin.com/company/r3actr-innovations/" target="_blank" rel="noopener noreferrer">
-              <Button variant="ghost" size="icon">
-                <Linkedin className="h-5 w-5" />
-                <span className="sr-only">LinkedIn</span>
-              </Button>
+              <motion.div whileHover={socialHover}>
+                <Button variant="ghost" size="icon">
+                  <Linkedin className="h-5 w-5" />
+                  <span className="sr-only">LinkedIn</span>
+                </Button>
+              </motion.div>
             </Link>
           </div>
         </div>

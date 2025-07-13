@@ -6,6 +6,11 @@ import { Mail, Instagram, Linkedin } from "lucide-react";
 import Link from "next/link";
 
 export default function Contact() {
+  const socialHover = {
+    scale: 1.2,
+    transition: { type: "spring", stiffness: 300, damping: 10 },
+  };
+
   return (
     <section id="contact" className="relative py-20 sm:py-32 bg-transparent">
       <div className="container mx-auto px-4 relative z-10">
@@ -44,16 +49,20 @@ export default function Contact() {
 
           <div className="flex items-center space-x-4">
             <Link href="https://www.instagram.com/r3actr/?__pwa=1" target="_blank" rel="noopener noreferrer">
-              <Button variant="ghost" size="icon" className="w-12 h-12 hover:text-primary">
-                <Instagram className="h-7 w-7" />
-                <span className="sr-only">Instagram</span>
-              </Button>
+              <motion.div whileHover={socialHover}>
+                <Button variant="ghost" size="icon" className="w-12 h-12 hover:text-primary">
+                  <Instagram className="h-7 w-7" />
+                  <span className="sr-only">Instagram</span>
+                </Button>
+              </motion.div>
             </Link>
             <Link href="https://www.linkedin.com/company/r3actr-innovations/" target="_blank" rel="noopener noreferrer">
-              <Button variant="ghost" size="icon" className="w-12 h-12 hover:text-primary">
-                <Linkedin className="h-7 w-7" />
-                <span className="sr-only">LinkedIn</span>
-              </Button>
+              <motion.div whileHover={socialHover}>
+                <Button variant="ghost" size="icon" className="w-12 h-12 hover:text-primary">
+                  <Linkedin className="h-7 w-7" />
+                  <span className="sr-only">LinkedIn</span>
+                </Button>
+              </motion.div>
             </Link>
           </div>
         </motion.div>

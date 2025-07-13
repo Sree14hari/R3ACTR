@@ -19,6 +19,11 @@ export default function Header() {
 
   const closeSheet = () => setSheetOpen(false);
 
+  const socialHover = {
+    scale: 1.2,
+    transition: { type: "spring", stiffness: 300, damping: 10 },
+  };
+
   return (
     <motion.header
       initial={{ y: -100, opacity: 0 }}
@@ -57,16 +62,20 @@ export default function Header() {
           <div className="flex items-center justify-end space-x-2">
             <div className="hidden md:flex items-center space-x-2">
                 <Link href="https://www.instagram.com/r3actr/?__pwa=1" target="_blank" rel="noopener noreferrer">
+                  <motion.div whileHover={socialHover}>
                     <Button variant="ghost" size="icon">
                         <Instagram className="h-5 w-5" />
                         <span className="sr-only">Instagram</span>
                     </Button>
+                  </motion.div>
                 </Link>
                 <Link href="https://www.linkedin.com/company/r3actr-innovations/" target="_blank" rel="noopener noreferrer">
+                  <motion.div whileHover={socialHover}>
                     <Button variant="ghost" size="icon">
                         <Linkedin className="h-5 w-5" />
                         <span className="sr-only">LinkedIn</span>
                     </Button>
+                  </motion.div>
                 </Link>
             </div>
             <div className="md:hidden">

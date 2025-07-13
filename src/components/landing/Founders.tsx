@@ -77,6 +77,11 @@ const hoverEffect = {
   transition: { type: "spring", stiffness: 300, damping: 10 },
 };
 
+const socialHover = {
+  scale: 1.2,
+  transition: { type: "spring", stiffness: 300, damping: 10 },
+};
+
 export default function Founders() {
   return (
     <section id="members" className="relative py-20 sm:py-32 bg-transparent overflow-hidden">
@@ -124,22 +129,28 @@ export default function Founders() {
                 <CardFooter className="justify-center pt-4">
                   <div className="flex items-center space-x-2">
                     <Link href={founder.linkedin} target="_blank" rel="noopener noreferrer">
-                      <Button variant="ghost" size="icon" className="hover:text-primary">
-                        <Linkedin className="h-5 w-5" />
-                        <span className="sr-only">LinkedIn</span>
-                      </Button>
+                      <motion.div whileHover={socialHover}>
+                        <Button variant="ghost" size="icon" className="hover:text-primary">
+                          <Linkedin className="h-5 w-5" />
+                          <span className="sr-only">LinkedIn</span>
+                        </Button>
+                      </motion.div>
                     </Link>
                     <Link href={founder.github} target="_blank" rel="noopener noreferrer">
-                      <Button variant="ghost" size="icon" className="hover:text-primary">
-                        <Github className="h-5 w-5" />
-                        <span className="sr-only">GitHub</span>
-                      </Button>
+                       <motion.div whileHover={socialHover}>
+                        <Button variant="ghost" size="icon" className="hover:text-primary">
+                          <Github className="h-5 w-5" />
+                          <span className="sr-only">GitHub</span>
+                        </Button>
+                      </motion.div>
                     </Link>
                     <Link href={`mailto:${founder.email}`}>
-                      <Button variant="ghost" size="icon" className="hover:text-primary">
-                        <Mail className="h-5 w-5" />
-                        <span className="sr-only">Email</span>
-                      </Button>
+                       <motion.div whileHover={socialHover}>
+                        <Button variant="ghost" size="icon" className="hover:text-primary">
+                          <Mail className="h-5 w-5" />
+                          <span className="sr-only">Email</span>
+                        </Button>
+                      </motion.div>
                     </Link>
                   </div>
                 </CardFooter>
