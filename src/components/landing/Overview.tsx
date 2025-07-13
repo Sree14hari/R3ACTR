@@ -17,6 +17,11 @@ const cardVariants = {
   }),
 };
 
+const hoverEffect = {
+  scale: 1.05,
+  transition: { type: "spring", stiffness: 300, damping: 10 },
+};
+
 export default function Overview() {
   return (
     <section id="overview" className="relative py-20 sm:py-32 bg-transparent overflow-hidden">
@@ -37,7 +42,7 @@ export default function Overview() {
         </motion.div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          <motion.div custom={0} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} variants={cardVariants}>
+          <motion.div custom={0} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} variants={cardVariants} whileHover={hoverEffect}>
             <Card className="h-full bg-card/50 border-border/20 shadow-lg hover:border-primary/50 transition-all duration-300 hover:shadow-primary/20 backdrop-blur-sm">
               <CardHeader className="flex flex-row items-center gap-4">
                 <Rocket className="w-8 h-8 text-primary" />
@@ -56,7 +61,7 @@ export default function Overview() {
             </Card>
           </motion.div>
 
-          <motion.div custom={1} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} variants={cardVariants}>
+          <motion.div custom={1} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} variants={cardVariants} whileHover={hoverEffect}>
             <Card className="h-full bg-card/50 border-border/20 shadow-lg hover:border-primary/50 transition-all duration-300 hover:shadow-primary/20 backdrop-blur-sm">
               <CardHeader className="flex flex-row items-center gap-4">
                 <Target className="w-8 h-8 text-primary" />
@@ -73,7 +78,7 @@ export default function Overview() {
             </Card>
           </motion.div>
 
-          <motion.div custom={2} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} variants={cardVariants}>
+          <motion.div custom={2} initial="hidden" whileInView="visible" viewport={{ once: true, amount: 0.5 }} variants={cardVariants} whileHover={hoverEffect}>
             <Card className="h-full bg-card/50 border-border/20 shadow-lg hover:border-primary/50 transition-all duration-300 hover:shadow-primary/20 backdrop-blur-sm">
               <CardHeader className="flex flex-row items-center gap-4">
                 <Users className="w-8 h-8 text-primary" />
