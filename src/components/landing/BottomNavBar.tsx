@@ -17,12 +17,11 @@ export default function BottomNavBar() {
   const pathname = usePathname();
 
   const isLinkActive = (href: string) => {
+    // For hash links on the homepage, check if the path is the root.
     if (href.includes("#")) {
-      // For hash links, we can't rely on pathname alone.
-      // A more complex logic might be needed if you want to track scroll position.
-      // For now, let's consider the root path as active for all hash links on the homepage.
       return pathname === '/';
     }
+    // For direct links like /projects, check for an exact match.
     return pathname === href;
   };
 
