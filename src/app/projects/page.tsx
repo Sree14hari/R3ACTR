@@ -4,19 +4,21 @@
 import Header from "@/components/landing/Header";
 import Footer from "@/components/landing/Footer";
 import Background from "@/components/landing/Background";
-import ProjectCard from "@/components/projects/ProjectCard";
 import { motion } from "framer-motion";
+import Image from "next/image";
+import Link from "next/link";
+import { Badge } from "@/components/ui/badge";
+import { Button } from "@/components/ui/button";
+import { ArrowUpRight } from "lucide-react";
 
-const projects = [
-    {
-        title: "SemSync – Your Smart Academic Companion",
-        description: "SemSync is an all-in-one academic toolkit designed for Kerala Technical University (KTU) students. Built by the R3ACTR team, SemSync simplifies the student journey by bringing together everything you need — notes, past question papers, college events, and more — all in one clean, intuitive app.",
-        image: "https://placehold.co/600x400.png",
-        aiHint: "academic app mobile",
-        tags: ["Flutter", "Firebase", "Education", "Mobile App"],
-        link: "#",
-    },
-];
+const project = {
+    title: "SemSync – Your Smart Academic Companion",
+    description: "SemSync is an all-in-one academic toolkit designed for Kerala Technical University (KTU) students. Built by the R3ACTR team, SemSync simplifies the student journey by bringing together everything you need — notes, past question papers, college events, and more — all in one clean, intuitive app.",
+    image: "https://placehold.co/1200x800.png",
+    aiHint: "academic app mobile",
+    tags: ["Flutter", "Firebase", "Education", "Mobile App"],
+    link: "#",
+};
 
 export default function ProjectsPage() {
     return (
@@ -41,11 +43,44 @@ export default function ProjectsPage() {
                             </p>
                         </motion.div>
 
-                        <div className="grid grid-cols-1 md:grid-cols-1 lg:grid-cols-1 gap-8 max-w-2xl mx-auto">
-                            {projects.map((project, index) => (
-                                <ProjectCard key={index} project={project} index={index} />
-                            ))}
-                        </div>
+                        <motion.div
+                            initial={{ opacity: 0, y: 50 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true, amount: 0.3 }}
+                            transition={{ duration: 0.5, delay: 0.2 }}
+                            className="grid md:grid-cols-2 gap-8 md:gap-12 items-center max-w-5xl mx-auto bg-card/30 p-8 rounded-lg border border-border/20 backdrop-blur-sm"
+                        >
+                            <motion.div 
+                                className="relative w-full aspect-[4/3] rounded-lg overflow-hidden shadow-lg"
+                                whileHover={{ scale: 1.03 }}
+                                transition={{ type: "spring", stiffness: 300 }}
+                            >
+                                <Image
+                                    src={project.image}
+                                    alt={project.title}
+                                    layout="fill"
+                                    objectFit="cover"
+                                    data-ai-hint={project.aiHint}
+                                />
+                            </motion.div>
+                            <div className="flex flex-col justify-center">
+                                <h2 className="text-3xl font-bold font-display text-primary mb-4">{project.title}</h2>
+                                <p className="text-muted-foreground font-sans mb-6">
+                                    {project.description}
+                                </p>
+                                <div className="flex flex-wrap gap-2 mb-6">
+                                    {project.tags.map((tag) => (
+                                        <Badge key={tag} variant="secondary" className="font-sans">{tag}</Badge>
+                                    ))}
+                                </div>
+                                <Link href={project.link} target="_blank" rel="noopener noreferrer">
+                                    <Button variant="outline" className="w-full sm:w-auto font-sans bg-primary/10 hover:bg-primary/20">
+                                        View Project
+                                        <ArrowUpRight className="ml-2 h-4 w-4" />
+                                    </Button>
+                                </Link>
+                            </div>
+                        </motion.div>
                     </div>
                 </main>
                 <Footer />
