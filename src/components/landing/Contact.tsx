@@ -32,7 +32,11 @@ export default function Contact() {
             className="flex flex-col items-center gap-6"
         >
           <Link href="mailto:r3actr@gmail.com">
-            <Button size="lg" className="font-sans text-lg">
+            <Button 
+              size="lg" 
+              variant="outline"
+              className="font-sans text-lg bg-primary/10 hover:bg-primary/20 backdrop-blur-sm"
+            >
               <Mail className="mr-2 h-5 w-5" />
               r3actr@gmail.com
             </Button>
