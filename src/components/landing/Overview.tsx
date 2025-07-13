@@ -50,7 +50,7 @@ export default function Overview() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground font-sans">
-                  R3CTR is a next-generation student-led software innovation
+                  R3ACTR is a next-generation student-led software innovation
                   startup, committed to building intelligent, impactful, and
                   accessible digital solutions. Rooted in creativity and driven
                   by a passion for technology, we focus on creating products that
@@ -86,7 +86,7 @@ export default function Overview() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground font-sans">
-                  R3CTR is more than just a startup — it's a movement. We're a
+                  R3ACTR is more than just a startup — it's a movement. We're a
                   team of young tech enthusiasts, builders, and visionaries
                   shaping tools for tomorrow — today.
                 </p>

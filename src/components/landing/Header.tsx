@@ -10,9 +10,10 @@ import { useState } from "react";
 import { useTheme } from "next-themes";
 
 const navLinks = [
-  { href: "#overview", label: "Overview" },
-  { href: "#members", label: "Founders" },
-  { href: "#contact", label: "Contact" },
+  { href: "/#overview", label: "Overview" },
+  { href: "/#members", label: "Founders" },
+  { href: "/projects", label: "Projects" },
+  { href: "/#contact", label: "Contact" },
 ];
 
 function ThemeToggle() {
