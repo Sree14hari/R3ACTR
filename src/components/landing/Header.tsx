@@ -50,13 +50,13 @@ export default function Header() {
             ))}
           </nav>
           <div className="flex items-center justify-end space-x-2">
-            <Link href="#" target="_blank" rel="noopener noreferrer">
+            <Link href="https://www.instagram.com/r3actr/?__pwa=1" target="_blank" rel="noopener noreferrer">
                 <Button variant="ghost" size="icon">
                     <Instagram className="h-5 w-5" />
                     <span className="sr-only">Instagram</span>
                 </Button>
             </Link>
-            <Link href="#" target="_blank" rel="noopener noreferrer">
+            <Link href="https://www.linkedin.com/company/r3actr-innovations/" target="_blank" rel="noopener noreferrer">
                 <Button variant="ghost" size="icon">
                     <Linkedin className="h-5 w-5" />
                     <span className="sr-only">LinkedIn</span>
