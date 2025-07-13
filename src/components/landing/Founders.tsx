@@ -12,7 +12,7 @@ const founders = [
     description: "Designs intuitive, accessible, and beautiful interfaces. Ensures every product feels as good as it functions — blending usability with a modern aesthetic.",
     icon: Palette,
     initials: "AR",
-    image: "https://placehold.co/128x128.png",
+    image: "/images/abhinav.png",
     aiHint: "designer portrait"
   },
   {
@@ -21,7 +21,7 @@ const founders = [
     description: "Expert in Flutter and cross-platform mobile/web development. Leads end-to-end app creation — from UI to deployment — with a focus on speed, simplicity, and offline capabilities.",
     icon: Smartphone,
     initials: "SR",
-    image: "https://placehold.co/128x128.png",
+    image: "/images/sreehari.png",
     aiHint: "developer portrait"
   },
   {
@@ -30,7 +30,7 @@ const founders = [
     description: "Works on machine learning models, intelligent systems, and data-driven features. Brings smart functionality to life with a focus on innovation and accuracy.",
     icon: Cpu,
     initials: "KV",
-    image: "https://placehold.co/128x128.png",
+    image: "/images/kalidas.png",
     aiHint: "engineer portrait"
   },
   {
@@ -39,7 +39,7 @@ const founders = [
     description: "Builds scalable web systems, APIs, and robust backends. Bridges frontend and backend to deliver seamless, reliable digital experiences.",
     icon: Globe,
     initials: "NS",
-    image: "https://placehold.co/128x128.png",
+    image: "/images/neeraj.png",
     aiHint: "developer portrait"
   },
 ];
