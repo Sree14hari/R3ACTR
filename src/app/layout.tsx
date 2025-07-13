@@ -1,10 +1,15 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
-import { Inter, Space_Grotesk } from 'next/font/google';
+import { Inter } from 'next/font/google';
+import localFont from 'next/font/local';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space-grotesk', weight: ['400', '700'] });
+const beyno = localFont({
+  src: '../../public/fonts/BEYNO.otf',
+  variable: '--font-display',
+  display: 'swap',
+});
 
 
 export const metadata: Metadata = {
@@ -19,7 +24,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans antialiased bg-background`}>
+      <body className={`${inter.variable} ${beyno.variable} font-sans antialiased bg-background`}>
         {children}
         <Toaster />
       </body>
