@@ -19,7 +19,7 @@ export default function Hero() {
             stiffness: 100,
             delay: 0.2,
           }}
-          className="font-display text-[10vw] lg:text-[8vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
+          className="font-display text-[14vw] sm:text-[12vw] md:text-[10vw] lg:text-[8vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
         >
           R3ACTR
         </motion.h1>
@@ -31,7 +31,7 @@ export default function Hero() {
             stiffness: 100,
             delay: 0.4,
           }}
-          className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto"
+          className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto font-sans"
         >
           Results Through Action, Creativity, Teamwork and Research
         </motion.p>

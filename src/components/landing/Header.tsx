@@ -2,9 +2,11 @@
 
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Instagram, Linkedin } from "lucide-react";
+import { Instagram, Linkedin, Menu } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { useState } from "react";
 
 const navLinks = [
   { href: "#overview", label: "Overview" },
@@ -13,8 +15,12 @@ const navLinks = [
 ];
 
 export default function Header() {
+  const [isSheetOpen, setSheetOpen] = useState(false);
+
+  const closeSheet = () => setSheetOpen(false);
+
   return (
-    <motion.header 
+    <motion.header
       initial={{ y: -100, opacity: 0 }}
       animate={{ y: 0, opacity: 1 }}
       transition={{ duration: 0.5 }}
@@ -22,7 +28,7 @@ export default function Header() {
     >
       <div className="container mx-auto px-4">
         <div className="flex h-16 items-center">
-          <Link href="/" className="mr-6 flex items-center">
+          <Link href="/" className="mr-auto flex items-center">
             <Image
               src="/images/rfretr.png"
               alt="R3ACTR Logo"
@@ -31,7 +37,7 @@ export default function Header() {
               priority
             />
           </Link>
-          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-muted-foreground flex-1 justify-center">
+          <nav className="hidden md:flex items-center gap-6 text-sm font-medium text-muted-foreground">
             {navLinks.map((link, i) => (
               <motion.div
                 key={link.href}
@@ -48,7 +54,7 @@ export default function Header() {
               </motion.div>
             ))}
           </nav>
-          <div className="flex items-center justify-end space-x-2">
+          <div className="flex items-center justify-end space-x-2 ml-auto md:ml-0">
             <Link href="https://www.instagram.com/r3actr/?__pwa=1" target="_blank" rel="noopener noreferrer">
                 <Button variant="ghost" size="icon">
                     <Instagram className="h-5 w-5" />
@@ -61,6 +67,41 @@ export default function Header() {
                     <span className="sr-only">LinkedIn</span>
                 </Button>
             </Link>
+            <div className="md:hidden">
+              <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
+                <SheetTrigger asChild>
+                  <Button variant="ghost" size="icon">
+                    <Menu className="h-6 w-6" />
+                    <span className="sr-only">Open menu</span>
+                  </Button>
+                </SheetTrigger>
+                <SheetContent side="right">
+                  <div className="flex flex-col gap-4 py-8">
+                  <Link href="/" className="mb-4 flex items-center">
+                    <Image
+                      src="/images/rfretr.png"
+                      alt="R3ACTR Logo"
+                      width={80}
+                      height={16}
+                      priority
+                    />
+                  </Link>
+                  <nav className="flex flex-col items-start gap-6 text-lg font-medium">
+                    {navLinks.map((link) => (
+                      <Link
+                        key={link.href}
+                        href={link.href}
+                        className="transition-colors hover:text-foreground"
+                        onClick={closeSheet}
+                      >
+                        {link.label}
+                      </Link>
+                    ))}
+                  </nav>
+                  </div>
+                </SheetContent>
+              </Sheet>
+            </div>
           </div>
         </div>
       </div>
