@@ -1,15 +1,15 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import { Inter, Space_Grotesk } from 'next/font/google';
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
-const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-plus-jakarta-sans', weight: ['700', '800'] });
+const spaceGrotesk = Space_Grotesk({ subsets: ['latin'], variable: '--font-space-grotesk', weight: ['400', '700'] });
 
 
 export const metadata: Metadata = {
-  title: 'Monexo',
-  description: "Your All-in-One Finance Management Platform",
+  title: 'R3ACTR',
+  description: "Accelerate your development workflow.",
 };
 
 export default function RootLayout({
@@ -19,7 +19,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <body className={`${inter.variable} ${plusJakartaSans.variable} font-sans antialiased bg-background`}>
+      <body className={`${inter.variable} ${spaceGrotesk.variable} font-sans antialiased bg-background`}>
         {children}
         <Toaster />
       </body>

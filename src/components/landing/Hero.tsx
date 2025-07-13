@@ -1,64 +1,87 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
-import { ArrowRight, Banknote } from "lucide-react";
-import Image from "next/image";
+import { ArrowRight, Bot } from "lucide-react";
+import { motion } from "framer-motion";
 
 export default function Hero() {
+  const containerVariants = {
+    hidden: { opacity: 0 },
+    visible: {
+      opacity: 1,
+      transition: {
+        staggerChildren: 0.2,
+        delayChildren: 0.3,
+      },
+    },
+  };
+
+  const itemVariants = {
+    hidden: { y: 20, opacity: 0 },
+    visible: { 
+      y: 0, 
+      opacity: 1,
+      transition: {
+        type: "spring",
+        stiffness: 100
+      }
+    },
+  };
+
   return (
     <section className="relative w-full py-20 md:py-32 overflow-hidden">
-      <div className="container mx-auto px-4 text-center relative z-10">
-        
-        {/* Giant Text in Background */}
-        <h1 className="absolute inset-x-0 top-1/2 -translate-y-1/2 font-extrabold text-[20vw] md:text-[18vw] lg:text-[15rem] text-gray-500/10 leading-none select-none z-0">
-          Monexo
-        </h1>
-        
-        {/* UI Images */}
-        <div className="relative z-10 flex justify-center items-center">
-          <div className="relative w-full max-w-5xl h-[400px] md:h-[600px]">
-            <Image 
-              src="https://placehold.co/300x400.png"
-              alt="App Screenshot 1"
-              width={300}
-              height={400}
-              className="absolute top-0 left-0 -translate-x-1/4 md:-translate-x-1/3 rotate-[-15deg] rounded-3xl shadow-2xl bg-white/5 backdrop-blur-md border border-white/10"
-              data-ai-hint="finance app dark"
-            />
-             <Image 
-              src="https://placehold.co/350x700.png"
-              alt="App Screenshot center"
-              width={350}
-              height={700}
-              className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 z-20 rounded-3xl shadow-2xl bg-white/5 backdrop-blur-md border border-white/10"
-              data-ai-hint="finance app dark"
-            />
-             <Image 
-              src="https://placehold.co/300x400.png"
-              alt="App Screenshot 2"
-              width={300}
-              height={400}
-              className="absolute bottom-0 right-0 translate-x-1/4 md:translate-x-1/3 rotate-[15deg] rounded-3xl shadow-2xl bg-white/5 backdrop-blur-md border border-white/10"
-              data-ai-hint="finance app dark"
-            />
-          </div>
-        </div>
-
-        {/* Bottom Bar */}
-        <div className="absolute bottom-8 left-0 right-0 z-30">
-            <div className="container mx-auto px-4">
-                <div className="flex justify-between items-center">
-                    <div className="flex items-center gap-2 text-sm text-muted-foreground">
-                        <Banknote className="w-5 h-5" />
-                        <span>Expense Control</span>
-                    </div>
-                    <p className="text-sm text-muted-foreground hidden md:block">Your All-in-One Finance Management Platform</p>
-                    <Button variant="outline" className="bg-primary/10 border-primary/20 hover:bg-primary/20">
-                        Figma File <ArrowRight className="ml-2 h-4 w-4" />
-                    </Button>
-                </div>
-            </div>
-        </div>
+       <div
+        aria-hidden="true"
+        className="pointer-events-none absolute inset-x-0 -top-40 z-0 transform-gpu overflow-hidden blur-3xl sm:-top-80"
+      >
+        <div
+          style={{
+            clipPath:
+              'polygon(74.1% 44.1%, 100% 61.6%, 97.5% 26.9%, 85.5% 0.1%, 80.7% 2%, 72.5% 32.5%, 60.2% 62.4%, 52.4% 68.1%, 47.5% 58.3%, 45.2% 34.5%, 27.5% 76.7%, 0.1% 64.9%, 17.9% 100%, 27.6% 76.8%, 76.1% 97.7%, 74.1% 44.1%)',
+          }}
+          className="relative left-[calc(50%-11rem)] aspect-[1155/678] w-[36.125rem] -translate-x-1/2 rotate-[30deg] bg-gradient-to-tr from-[#8085ff] to-[#4c51bf] opacity-30 sm:left-[calc(50%-30rem)] sm:w-[72.1875rem]"
+        />
       </div>
-       <div className="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent z-20 pointer-events-none"></div>
+
+      <motion.div 
+        className="container mx-auto px-4 text-center relative z-10"
+        variants={containerVariants}
+        initial="hidden"
+        animate="visible"
+      >
+        <motion.div variants={itemVariants} className="inline-flex items-center rounded-full bg-secondary px-3 py-1 text-sm text-primary">
+          <Bot className="h-4 w-4 mr-2" />
+          <span>AI-Powered Automation is Here</span>
+        </motion.div>
+        
+        <motion.h1 
+          variants={itemVariants}
+          className="mt-6 font-display text-5xl md:text-7xl font-bold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70"
+        >
+          Build, Test, and Deploy <br/> with Unprecedented Speed
+        </motion.h1>
+
+        <motion.p 
+          variants={itemVariants}
+          className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground"
+        >
+          R3ACTR is the ultimate command center for modern software teams.
+          Streamline your entire development lifecycle, from idea to production,
+          with our intelligent, automated platform.
+        </motion.p>
+        
+        <motion.div 
+          variants={itemVariants}
+          className="mt-10 flex items-center justify-center gap-x-6"
+        >
+          <Button size="lg">
+            Get Started Free <ArrowRight className="ml-2" />
+          </Button>
+          <Button size="lg" variant="outline">
+            Request a Demo
+          </Button>
+        </motion.div>
+      </motion.div>
     </section>
   );
 }
