@@ -5,7 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Instagram, Linkedin, Menu } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
-import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
+import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { useState } from "react";
 
 const navLinks = [
@@ -78,6 +78,9 @@ export default function Header() {
                   </Button>
                 </SheetTrigger>
                 <SheetContent side="right">
+                  <SheetHeader>
+                    <SheetTitle className="sr-only">Navigation Menu</SheetTitle>
+                  </SheetHeader>
                   <div className="flex flex-col gap-4 py-8">
                   <Link href="/" className="mb-4 flex items-center">
                     <Image
