@@ -1,12 +1,11 @@
 import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
-import { Inter, Orbitron } from 'next/font/google';
+import { Orbitron } from 'next/font/google';
 
-const inter = Inter({ subsets: ['latin'], variable: '--font-inter' });
 const orbitron = Orbitron({
   subsets: ['latin'],
-  variable: '--font-display',
+  variable: '--font-sans',
   weight: ['400', '500', '600', '700', '800', '900'],
 });
 
@@ -23,7 +22,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
-      <body className={`${inter.variable} ${orbitron.variable} font-sans antialiased bg-background`}>
+      <body className={`${orbitron.variable} font-sans antialiased bg-background`}>
         {children}
         <Toaster />
       </body>
