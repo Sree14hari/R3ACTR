@@ -10,6 +10,7 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { ArrowUpRight } from "lucide-react";
+import BottomNavBar from "@/components/landing/BottomNavBar";
 
 const project = {
     title: "SemSync – Your Smart Academic Companion",
@@ -26,7 +27,7 @@ export default function ProjectsPage() {
             <Background />
             <div className="relative z-10 flex flex-col flex-1">
                 <Header />
-                <main className="flex-1 py-20 sm:py-32">
+                <main className="flex-1 py-20 sm:py-32 pb-20 md:pb-0">
                     <div className="container mx-auto px-4">
                         <motion.div
                             initial={{ opacity: 0, y: 20 }}
@@ -85,6 +86,7 @@ export default function ProjectsPage() {
                 </main>
                 <Footer />
             </div>
+            <BottomNavBar />
         </div>
     );
 }

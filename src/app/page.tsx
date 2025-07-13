@@ -7,6 +7,7 @@ import Background from "@/components/landing/Background";
 import Footer from "@/components/landing/Footer";
 import Founders from "@/components/landing/Founders";
 import Contact from "@/components/landing/Contact";
+import BottomNavBar from "@/components/landing/BottomNavBar";
 
 export default function Home() {
   return (
@@ -14,7 +15,7 @@ export default function Home() {
       <Background />
       <div className="relative z-10 flex flex-col flex-1">
         <Header />
-        <main className="flex-1">
+        <main className="flex-1 pb-20 md:pb-0">
           <Hero />
           <Overview />
           <Founders />
@@ -22,6 +23,7 @@ export default function Home() {
         </main>
         <Footer />
       </div>
+      <BottomNavBar />
     </div>
   );
 }
