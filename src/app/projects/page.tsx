@@ -17,7 +17,7 @@ const project = {
     image: "https://placehold.co/1200x800.png",
     aiHint: "academic app mobile",
     tags: ["Flutter", "Firebase", "Education", "Mobile App"],
-    link: "#",
+    link: "https://drive.google.com/file/d/1h1UWFbSncSAlQUcDezh54nApVxpfaM9o/view?usp=sharing",
 };
 
 export default function ProjectsPage() {
