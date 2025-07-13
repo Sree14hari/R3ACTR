@@ -29,8 +29,8 @@ export default function Footer() {
                 <div className="flex gap-4 text-sm text-muted-foreground mt-4 md:mt-0">
                     <Link href="#" className="hover:text-foreground">Privacy</Link>
                     <Link href="#" className="hover:text-foreground">Legal</Link>
-                    <Link href="#" className="hover-text-foreground">Terms</Link>
-                    <Link href="#" className="hover-text-foreground">Sitemap</Link>
+                    <Link href="#" className="hover:text-foreground">Terms</Link>
+                    <Link href="#" className="hover:text-foreground">Sitemap</Link>
                 </div>
             </div>
         </div>

@@ -2,26 +2,17 @@
 
 import { motion } from "framer-motion";
 import { useEffect } from "react";
+import Image from "next/image";
 
-const text = "R3ACTR";
-
-const containerVariants = {
-  hidden: { opacity: 0 },
-  visible: (i = 1) => ({
-    opacity: 1,
-    transition: { staggerChildren: 0.1, delayChildren: 0.04 * i },
-  }),
-};
-
-const letterVariants = {
-  hidden: { y: -50, opacity: 0 },
-  visible: {
-    y: 0,
-    opacity: 1,
+const imageVariants = {
+  initial: { scale: 1, opacity: 0.8 },
+  animate: {
+    scale: [1, 1.05, 1],
+    opacity: [0.8, 1, 0.8],
     transition: {
-      type: "spring",
-      stiffness: 300,
-      damping: 15,
+      duration: 1.5,
+      ease: "easeInOut",
+      repeat: Infinity,
     },
   },
 };
@@ -31,27 +22,25 @@ export default function Loader({ onComplete }: { onComplete: () => void }) {
     useEffect(() => {
         const timer = setTimeout(() => {
             onComplete();
-        }, 2000); // Duration of the loader
+        }, 2500); // Duration of the loader
         return () => clearTimeout(timer);
     }, [onComplete]);
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center bg-background">
-      <motion.h1
-        className="font-display text-[20vw] lg:text-[25vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-foreground to-foreground/70 leading-none"
-        variants={containerVariants}
-        initial="hidden"
-        animate="visible"
+       <motion.div
+        variants={imageVariants}
+        initial="initial"
+        animate="animate"
       >
-        {text.split("").map((char, index) => (
-          <motion.span
-            key={index}
-            variants={letterVariants}
-          >
-            {char}
-          </motion.span>
-        ))}
-      </motion.h1>
+        <Image
+          src="/images/rfretr.png"
+          alt="R3ACTR Logo"
+          width={200}
+          height={40}
+          priority
+        />
+      </motion.div>
     </div>
   );
 }
