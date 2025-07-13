@@ -141,6 +141,18 @@ export default function Hero() {
         >
           R3ACTR
         </motion.h1>
+        <motion.p
+          initial={{ y: 20, opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{
+            type: "spring",
+            stiffness: 100,
+            delay: 0.4,
+          }}
+          className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto"
+        >
+          Results Through Action, Creativity, Teamwork and Research
+        </motion.p>
       </motion.div>
     </section>
   );
