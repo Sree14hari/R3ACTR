@@ -2,6 +2,7 @@ import type {Metadata} from 'next';
 import './globals.css';
 import { Toaster } from "@/components/ui/toaster";
 import { Orbitron, Inter } from 'next/font/google';
+import { ThemeProvider } from '@/components/theme-provider';
 
 const orbitron = Orbitron({
   subsets: ['latin'],
@@ -26,10 +27,17 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className="dark" style={{scrollBehavior:'smooth'}}>
+    <html lang="en" suppressHydrationWarning style={{scrollBehavior:'smooth'}}>
       <body className={`${orbitron.variable} ${inter.variable} font-display antialiased bg-background`}>
-        {children}
-        <Toaster />
+        <ThemeProvider
+          attribute="class"
+          defaultTheme="dark"
+          enableSystem
+          disableTransitionOnChange
+        >
+          {children}
+          <Toaster />
+        </ThemeProvider>
       </body>
     </html>
   );

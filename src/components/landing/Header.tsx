@@ -2,17 +2,34 @@
 
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { Instagram, Linkedin, Menu } from "lucide-react";
+import { Instagram, Linkedin, Menu, Moon, Sun } from "lucide-react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { Sheet, SheetContent, SheetHeader, SheetTitle, SheetTrigger } from "@/components/ui/sheet";
 import { useState } from "react";
+import { useTheme } from "next-themes";
 
 const navLinks = [
   { href: "#overview", label: "Overview" },
   { href: "#members", label: "Founders" },
   { href: "#contact", label: "Contact" },
 ];
+
+function ThemeToggle() {
+  const { setTheme, theme } = useTheme();
+
+  return (
+    <Button
+      variant="ghost"
+      size="icon"
+      onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+    >
+      <Sun className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
+      <Moon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
+      <span className="sr-only">Toggle theme</span>
+    </Button>
+  );
+}
 
 export default function Header() {
   const [isSheetOpen, setSheetOpen] = useState(false);
@@ -78,6 +95,7 @@ export default function Header() {
                   </motion.div>
                 </Link>
             </div>
+            <ThemeToggle />
             <div className="md:hidden">
               <Sheet open={isSheetOpen} onOpenChange={setSheetOpen}>
                 <SheetTrigger asChild>
