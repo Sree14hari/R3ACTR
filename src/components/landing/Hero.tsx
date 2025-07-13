@@ -31,7 +31,7 @@ export default function Hero() {
             stiffness: 100,
             delay: 0.4,
           }}
-          className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto"
+          className="mt-4 text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto font-sans"
         >
           Results Through Action, Creativity, Teamwork and Research
         </motion.p>

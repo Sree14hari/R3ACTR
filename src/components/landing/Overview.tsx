@@ -33,10 +33,10 @@ export default function Overview() {
           transition={{ duration: 0.5 }}
           className="text-center mb-12"
         >
-          <h2 className="text-4xl font-bold tracking-tighter sm:text-5xl text-primary">
+          <h2 className="text-4xl font-bold tracking-tighter sm:text-5xl text-primary font-display">
             Who We Are
           </h2>
-          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-xl">
+          <p className="mt-4 max-w-2xl mx-auto text-muted-foreground md:text-xl font-sans">
             Built by Students. Powered by Passion.
           </p>
         </motion.div>
@@ -46,10 +46,10 @@ export default function Overview() {
             <Card className="h-full bg-card/50 border-border/20 shadow-lg hover:border-primary/50 transition-all duration-300 hover:shadow-primary/20 backdrop-blur-sm">
               <CardHeader className="flex flex-row items-center gap-4">
                 <Rocket className="w-8 h-8 text-primary" />
-                <CardTitle className="text-2xl">Our Mission</CardTitle>
+                <CardTitle className="text-2xl font-display">Our Mission</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-muted-foreground">
+                <p className="text-muted-foreground font-sans">
                   R3CTR is a next-generation student-led software innovation
                   startup, committed to building intelligent, impactful, and
                   accessible digital solutions. Rooted in creativity and driven
@@ -65,10 +65,10 @@ export default function Overview() {
             <Card className="h-full bg-card/50 border-border/20 shadow-lg hover:border-primary/50 transition-all duration-300 hover:shadow-primary/20 backdrop-blur-sm">
               <CardHeader className="flex flex-row items-center gap-4">
                 <Target className="w-8 h-8 text-primary" />
-                <CardTitle className="text-2xl">Our Vision</CardTitle>
+                <CardTitle className="text-2xl font-display">Our Vision</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-muted-foreground">
+                <p className="text-muted-foreground font-sans">
                   To empower users — especially students and underserved
                   communities — with innovative tools that simplify lives,
                   promote learning, and bridge digital gaps using open
@@ -82,10 +82,10 @@ export default function Overview() {
             <Card className="h-full bg-card/50 border-border/20 shadow-lg hover:border-primary/50 transition-all duration-300 hover:shadow-primary/20 backdrop-blur-sm">
               <CardHeader className="flex flex-row items-center gap-4">
                 <Users className="w-8 h-8 text-primary" />
-                <CardTitle className="text-2xl">Our Team</CardTitle>
+                <CardTitle className="text-2xl font-display">Our Team</CardTitle>
               </CardHeader>
               <CardContent>
-                <p className="text-muted-foreground">
+                <p className="text-muted-foreground font-sans">
                   R3CTR is more than just a startup — it's a movement. We're a
                   team of young tech enthusiasts, builders, and visionaries
                   shaping tools for tomorrow — today.
