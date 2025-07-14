@@ -20,7 +20,7 @@ export default function Background() {
           y: [0, 20, 0],
         }}
         transition={{
-          duration: 20,
+          duration: 10,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
@@ -38,11 +38,11 @@ export default function Background() {
           y: [0, -40, 0],
         }}
         transition={{
-          duration: 25,
+          duration: 12,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
-          delay: 5,
+          delay: 2.5,
         }}
       />
       <motion.div
@@ -57,11 +57,11 @@ export default function Background() {
           y: [0, 30, 0],
         }}
         transition={{
-          duration: 30,
+          duration: 15,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
-          delay: 2,
+          delay: 1,
         }}
       />
       <motion.div
@@ -76,11 +76,11 @@ export default function Background() {
           y: [0, 50, 0],
         }}
         transition={{
-          duration: 35,
+          duration: 17,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
-          delay: 7,
+          delay: 3.5,
         }}
       />
       <motion.div
@@ -95,11 +95,11 @@ export default function Background() {
           scale: [1, 1.2, 1],
         }}
         transition={{
-          duration: 28,
+          duration: 14,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
-          delay: 1,
+          delay: 0.5,
         }}
       />
       <motion.div
@@ -113,11 +113,11 @@ export default function Background() {
           scale: [1, 1.1, 1],
         }}
         transition={{
-          duration: 40,
+          duration: 20,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
-          delay: 3,
+          delay: 1.5,
         }}
       />
       <motion.div
@@ -130,11 +130,11 @@ export default function Background() {
           y: [0, -30, 0],
         }}
         transition={{
-          duration: 32,
+          duration: 16,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
-          delay: 4,
+          delay: 2,
         }}
       />
       <motion.div
@@ -147,11 +147,11 @@ export default function Background() {
           scale: [1, 1.1, 1],
         }}
         transition={{
-          duration: 38,
+          duration: 19,
           ease: "easeInOut",
           repeat: Infinity,
           repeatType: "mirror",
-          delay: 6,
+          delay: 3,
         }}
       />
     </div>
