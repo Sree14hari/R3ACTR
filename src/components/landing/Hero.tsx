@@ -19,7 +19,7 @@ export default function Hero() {
             stiffness: 100,
             delay: 0.2,
           }}
-          className="font-display text-[14vw] sm:text-[12vw] md:text-[10vw] lg:text-[8vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-zinc-300 via-zinc-400 to-zinc-300 leading-none"
+          className="font-display text-[14vw] sm:text-[12vw] md:text-[10vw] lg:text-[8vw] font-bold tracking-tighter text-transparent bg-clip-text bg-gradient-to-b from-zinc-900 via-zinc-700 to-zinc-900 dark:from-zinc-300 dark:via-zinc-400 dark:to-zinc-300 leading-none"
         >
           R3ACTR
         </motion.h1>
