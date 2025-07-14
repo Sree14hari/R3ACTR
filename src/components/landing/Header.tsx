@@ -42,6 +42,11 @@ export default function Header() {
     transition: { type: "spring", stiffness: 300, damping: 10 },
   };
 
+  const navItemHover = {
+    y: -2,
+    transition: { type: "spring", stiffness: 300 },
+  };
+
   return (
     <motion.header
       initial={{ y: -100, opacity: 0 }}
@@ -68,6 +73,7 @@ export default function Header() {
                 initial={{ y: -10, opacity: 0 }}
                 animate={{ y: 0, opacity: 1 }}
                 transition={{ duration: 0.3, delay: 0.2 + i * 0.1 }}
+                whileHover={navItemHover}
               >
                 <Link
                   href={link.href}

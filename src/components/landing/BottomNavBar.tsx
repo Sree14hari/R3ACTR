@@ -14,6 +14,12 @@ const navItems = [
 ];
 
 export default function BottomNavBar() {
+
+  const navItemHover = {
+    y: -3,
+    transition: { type: "spring", stiffness: 300, damping: 10 },
+  };
+
   return (
     <motion.div
       initial={{ y: 100 }}
@@ -33,8 +39,13 @@ export default function BottomNavBar() {
                   "flex flex-col items-center justify-center w-full h-full text-xs font-medium transition-colors text-muted-foreground hover:text-foreground"
                 )}
               >
-                <Icon className="h-5 w-5 mb-1" />
-                <span>{item.label}</span>
+                <motion.div 
+                  className="flex flex-col items-center"
+                  whileHover={navItemHover}
+                >
+                  <Icon className="h-5 w-5 mb-1" />
+                  <span>{item.label}</span>
+                </motion.div>
               </Link>
             );
           })}
