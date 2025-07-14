@@ -31,6 +31,7 @@ const founders = [
     linkedin: "https://www.linkedin.com/in/sree14hari/",
     github: "https://github.com/Sree14hari",
     email: "sreehari14shr@gmail.com",
+    portfolio: "https://shr-sreehari.web.app/",
   },
   {
     name: "Kalidas V.S",
@@ -144,6 +145,16 @@ export default function Founders() {
                         </Button>
                       </motion.div>
                     </Link>
+                    {founder.portfolio && (
+                      <Link href={founder.portfolio} target="_blank" rel="noopener noreferrer">
+                        <motion.div whileHover={socialHover}>
+                          <Button variant="ghost" size="icon" className="hover:text-primary">
+                            <Globe className="h-5 w-5" />
+                            <span className="sr-only">Portfolio</span>
+                          </Button>
+                        </motion.div>
+                      </Link>
+                    )}
                     <Link href={`mailto:${founder.email}`}>
                        <motion.div whileHover={socialHover}>
                         <Button variant="ghost" size="icon" className="hover:text-primary">
