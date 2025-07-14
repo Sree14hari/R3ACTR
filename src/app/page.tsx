@@ -8,6 +8,7 @@ import Footer from "@/components/landing/Footer";
 import Founders from "@/components/landing/Founders";
 import Contact from "@/components/landing/Contact";
 import BottomNavBar from "@/components/landing/BottomNavBar";
+import WhatWeDo from "@/components/landing/WhatWeDo";
 
 export default function Home() {
   return (
@@ -19,6 +20,7 @@ export default function Home() {
           <Hero />
           <Overview />
           <Founders />
+          <WhatWeDo />
           <Contact />
         </main>
         <Footer />
