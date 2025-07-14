@@ -38,7 +38,7 @@ const founders = [
     description: "Works on machine learning models, intelligent systems, and data-driven features. Brings smart functionality to life with a focus on innovation and accuracy.",
     icon: Cpu,
     initials: "KV",
-    image: "/images/kalidas.png",
+    image: "/images/kali.jpg",
     aiHint: "engineer portrait",
     linkedin: "https://www.linkedin.com/in/kalidas-v-s-853b0a293",
     github: "https://github.com/Kalidas797",
