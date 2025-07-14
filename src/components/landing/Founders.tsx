@@ -115,7 +115,7 @@ export default function Founders() {
               <Card className="h-full bg-card/50 border-border/20 shadow-lg hover:border-primary/50 transition-all duration-300 hover:shadow-primary/20 backdrop-blur-sm flex flex-col text-center">
                 <CardHeader className="items-center">
                   <Avatar className="w-24 h-24 mb-4 border-2 border-primary/50">
-                    <AvatarImage src={founder.image} alt={founder.name} data-ai-hint={founder.aiHint} />
+                    <AvatarImage src={founder.image} alt={founder.name} data-ai-hint={founder.aiHint} className="object-cover" />
                     <AvatarFallback>{founder.initials}</AvatarFallback>
                   </Avatar>
                   <CardTitle className="text-xl font-display">{founder.name}</CardTitle>
