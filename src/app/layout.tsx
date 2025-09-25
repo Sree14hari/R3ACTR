@@ -15,10 +15,56 @@ const inter = Inter({
   variable: '--font-sans',
 });
 
+const title = 'R3ACTR - Student-Led Software Innovation';
+const description =
+  'R3ACTR is a student-led software startup building intelligent, impactful, and accessible digital solutions. We specialize in AI, Full-Stack, Mobile Development, and UI/UX design.';
+const url = 'https://www.r3actr.com';
+
 
 export const metadata: Metadata = {
-  title: 'R3ACTR',
-  description: "Accelerate your development workflow.",
+  title: title,
+  description: description,
+  keywords: [
+    "R3ACTR",
+    "student startup",
+    "software development",
+    "AI",
+    "machine learning",
+    "full stack",
+    "mobile development",
+    "UI/UX design",
+    "SemSync",
+    "KTU",
+    "student innovation"
+  ],
+  metadataBase: new URL(url),
+  openGraph: {
+    type: 'website',
+    url: url,
+    title: title,
+    description: description,
+    images: [
+      {
+        url: '/images/rfretr.png',
+        width: 1200,
+        height: 630,
+        alt: 'R3ACTR Logo',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: title,
+    description: description,
+    images: ['/images/rfretr.png'],
+  },
+  verification: {
+    google: 'AlVkOUtDz9kblnBwibgjZxwYC-FL-hE3HO9BeUHe1yI',
+  },
+  themeColor: [
+    { media: '(prefers-color-scheme: light)', color: 'white' },
+    { media: '(prefers-color-scheme: dark)', color: 'black' },
+  ],
 };
 
 export default function RootLayout({
