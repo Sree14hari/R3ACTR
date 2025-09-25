@@ -59,7 +59,7 @@ export const metadata: Metadata = {
     images: ['/images/rfretr.png'],
   },
   verification: {
-    google: 'AlVkOUtDz9kblnBwibgjZxwYC-FL-hE3HO9BeUHe1yI',
+    google: 'UxZm8TRlYXQwnN3FSNL8_YWDoyHx-UwmSqfQSN9fD_s',
   },
   themeColor: [
     { media: '(prefers-color-scheme: light)', color: 'white' },
