@@ -31,7 +31,7 @@ const founders = [
     linkedin: "https://www.linkedin.com/in/sree14hari/",
     github: "https://github.com/Sree14hari",
     email: "sreehari14shr@gmail.com",
-    portfolio: "https://shr-sreehari.web.app/",
+    portfolio: "https://sree14hari.vercel.app",
   },
   {
     name: "Kalidas V.S",
